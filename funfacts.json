@@ -1,6 +1,10 @@
 {
- "datum": "03.12.2026",
- "facts_heute": [],
+ "datum": "04.12.2026",
+ "facts_heute": [
+  "Das älteste noch existierende Bauwerk der Welt mit einem geschlossenen Gewölbe ist das Pantheon in Rom, dessen unbewehrte Betonkuppel seit fast 2.000 Jahren stabil steht.",
+  "Die Zunge eines Blauwals ist so schwer, dass sie in etwa das Gewicht eines ausgewachsenen asiatischen Elefanten erreicht.",
+  "Im alten Rom wurden getrocknete Kirschen, Minze und pulverisierte Asche aus Hirschgeweihen verwendet, um die Zähne zu reinigen und Zahncreme herzustellen."
+ ],
  "alle": [
   "Der Ozean bedeckt zwar mehr als 70 Prozent der Erdoberfläche, ist jedoch bis heute zu weniger als 25 Prozent detailliert kartiert worden.",
   "Honig verdirbt durch seinen sehr geringen Wassergehalt und hohen Zuckergehalt praktisch nie; Archäologen fanden in altägyptischen Gräbern noch essbaren Honig.",
@@ -52,7 +56,10 @@
   "Das erste Videospiel der Welt namens 'Tennis for Two' wurde 1958 von einem Physiker erfunden und auf dem Bildschirm eines Oszilloskops gespielt.",
   "Der Planet Saturn besitzt eine so geringe mittlere Dichte, dass er theoretisch in einem ausreichend großen Wasserbecken schwimmen würde.",
   "Die erste jemals verschickte SMS wurde im Dezember 1992 von einem Ingenieur gesendet und enthielt schlicht die Worte 'Merry Christmas'.",
-  "Schnecken können sich bei ungünstigen Umweltbedingungen wie extremer Trockenheit oder Kälte in Ihr Gehäuse zurückziehen und bis zu drei Jahre lang durchschlafen."
+  "Schnecken können sich bei ungünstigen Umweltbedingungen wie extremer Trockenheit oder Kälte in Ihr Gehäuse zurückziehen und bis zu drei Jahre lang durchschlafen.",
+  "Das älteste noch existierende Bauwerk der Welt mit einem geschlossenen Gewölbe ist das Pantheon in Rom, dessen unbewehrte Betonkuppel seit fast 2.000 Jahren stabil steht.",
+  "Die Zunge eines Blauwals ist so schwer, dass sie in etwa das Gewicht eines ausgewachsenen asiatischen Elefanten erreicht.",
+  "Im alten Rom wurden getrocknete Kirschen, Minze und pulverisierte Asche aus Hirschgeweihen verwendet, um die Zähne zu reinigen und Zahncreme herzustellen."
  ],
  "daten": {
   "Der Mount Everest wächst durch die Erdwärme und die Kollision der indischen und eurasischen Kontinentalplatte jedes Jahr um etwa vier Millimeter in die Höhe.": "17.11.2026",
@@ -93,6 +100,9 @@
   "Das erste Videospiel der Welt namens 'Tennis for Two' wurde 1958 von einem Physiker erfunden und auf dem Bildschirm eines Oszilloskops gespielt.": "30.11.2026",
   "Der Planet Saturn besitzt eine so geringe mittlere Dichte, dass er theoretisch in einem ausreichend großen Wasserbecken schwimmen würde.": "01.12.2026",
   "Die erste jemals verschickte SMS wurde im Dezember 1992 von einem Ingenieur gesendet und enthielt schlicht die Worte 'Merry Christmas'.": "01.12.2026",
-  "Schnecken können sich bei ungünstigen Umweltbedingungen wie extremer Trockenheit oder Kälte in Ihr Gehäuse zurückziehen und bis zu drei Jahre lang durchschlafen.": "01.12.2026"
+  "Schnecken können sich bei ungünstigen Umweltbedingungen wie extremer Trockenheit oder Kälte in Ihr Gehäuse zurückziehen und bis zu drei Jahre lang durchschlafen.": "01.12.2026",
+  "Das älteste noch existierende Bauwerk der Welt mit einem geschlossenen Gewölbe ist das Pantheon in Rom, dessen unbewehrte Betonkuppel seit fast 2.000 Jahren stabil steht.": "04.12.2026",
+  "Die Zunge eines Blauwals ist so schwer, dass sie in etwa das Gewicht eines ausgewachsenen asiatischen Elefanten erreicht.": "04.12.2026",
+  "Im alten Rom wurden getrocknete Kirschen, Minze und pulverisierte Asche aus Hirschgeweihen verwendet, um die Zähne zu reinigen und Zahncreme herzustellen.": "04.12.2026"
  }
 }
