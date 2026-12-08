@@ -1,6 +1,10 @@
 {
- "datum": "07.12.2026",
- "facts_heute": [],
+ "datum": "08.12.2026",
+ "facts_heute": [
+  "Das Herz einer Spitzmaus schlägt im Ruhezustand rund 800-mal pro Minute und kann bei extremer Aufregung auf über 1.200 Schläge beschleunigen.",
+  "Im US-Bundesstaat Oregon existiert ein Hallimasch-Pilzgeflecht, das sich über rund neun Quadratkilometer erstreckt und als das flächenmäßig größte bekannte Lebewesen der Erde gilt.",
+  "Auf der indonesischen Insel Java brennt am Vulkan Ijen nachts eine blau leuchtende Flamme, die durch entweichende und sich entzündende Schwefelgase entsteht."
+ ],
  "alle": [
   "Der Ozean bedeckt zwar mehr als 70 Prozent der Erdoberfläche, ist jedoch bis heute zu weniger als 25 Prozent detailliert kartiert worden.",
   "Honig verdirbt durch seinen sehr geringen Wassergehalt und hohen Zuckergehalt praktisch nie; Archäologen fanden in altägyptischen Gräbern noch essbaren Honig.",
@@ -61,7 +65,10 @@
   "Der Erfinder der charakteristischen Pringles-Dose, Fredric Baur, ließ sich nach seinem Tod im Jahr 2008 auf eigenen Wunsch mit einem Teil seiner Asche in einer Pringles-Packung beerdigen.",
   "Das Herz eines Kolibris kann im Flug eine Frequenz von mehr als 1.200 Schlägen pro Minute erreichen.",
   "Aufgrund der Reibung von Gezeitenkräften verlängert sich ein Erdtag pro Jahrhundert um etwa 1,7 Millisekunden.",
-  "Das chemische Element Osmium ist das dichteste natürlich vorkommende Element und mehr als doppelt so schwer wie Blei."
+  "Das chemische Element Osmium ist das dichteste natürlich vorkommende Element und mehr als doppelt so schwer wie Blei.",
+  "Das Herz einer Spitzmaus schlägt im Ruhezustand rund 800-mal pro Minute und kann bei extremer Aufregung auf über 1.200 Schläge beschleunigen.",
+  "Im US-Bundesstaat Oregon existiert ein Hallimasch-Pilzgeflecht, das sich über rund neun Quadratkilometer erstreckt und als das flächenmäßig größte bekannte Lebewesen der Erde gilt.",
+  "Auf der indonesischen Insel Java brennt am Vulkan Ijen nachts eine blau leuchtende Flamme, die durch entweichende und sich entzündende Schwefelgase entsteht."
  ],
  "daten": {
   "Der Mount Everest wächst durch die Erdwärme und die Kollision der indischen und eurasischen Kontinentalplatte jedes Jahr um etwa vier Millimeter in die Höhe.": "17.11.2026",
@@ -111,6 +118,9 @@
   "Der Erfinder der charakteristischen Pringles-Dose, Fredric Baur, ließ sich nach seinem Tod im Jahr 2008 auf eigenen Wunsch mit einem Teil seiner Asche in einer Pringles-Packung beerdigen.": "05.12.2026",
   "Das Herz eines Kolibris kann im Flug eine Frequenz von mehr als 1.200 Schlägen pro Minute erreichen.": "06.12.2026",
   "Aufgrund der Reibung von Gezeitenkräften verlängert sich ein Erdtag pro Jahrhundert um etwa 1,7 Millisekunden.": "06.12.2026",
-  "Das chemische Element Osmium ist das dichteste natürlich vorkommende Element und mehr als doppelt so schwer wie Blei.": "06.12.2026"
+  "Das chemische Element Osmium ist das dichteste natürlich vorkommende Element und mehr als doppelt so schwer wie Blei.": "06.12.2026",
+  "Das Herz einer Spitzmaus schlägt im Ruhezustand rund 800-mal pro Minute und kann bei extremer Aufregung auf über 1.200 Schläge beschleunigen.": "08.12.2026",
+  "Im US-Bundesstaat Oregon existiert ein Hallimasch-Pilzgeflecht, das sich über rund neun Quadratkilometer erstreckt und als das flächenmäßig größte bekannte Lebewesen der Erde gilt.": "08.12.2026",
+  "Auf der indonesischen Insel Java brennt am Vulkan Ijen nachts eine blau leuchtende Flamme, die durch entweichende und sich entzündende Schwefelgase entsteht.": "08.12.2026"
  }
 }
