@@ -40,7 +40,7 @@ def sauber(text):
 
 def get_json(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(r   fehler.append(f"{modell}: {str(ex)[:300]}")
+        with urllib.request.urlopen(req, timeout=20) as r:
             print("Gemini-Fehler:", modell, ex)
             time.sleep(20)
     if daten:
