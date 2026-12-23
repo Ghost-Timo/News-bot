@@ -531,16 +531,19 @@ page = (
     '<meta name="viewport" content="width=device-width,initial-scale=1">'
     "<title>News</title><style>" + CSS + "</style>"
     "<nav>" + btn("main", "p-news", "News", True) + btn("main", "p-aktien", "Aktien")
-    + btn("main", "p-fun", "Fun Facts") + btn("main", "p-todo", "To-do") + "</nav>"
+    + btn("main", "p-fun", "Fun Facts") + btn("main", "p-todo", "To-do")
+    + btn("main", "p-board", "Whiteboard") + "</nav>"
     f'<div class="wrap"><h1>News {heute}</h1><div class="stand">Stand: {stand}</div>'
     f'<section data-panel="main" id="p-news"><div class="top"><h2>Das Wichtigste</h2>{oben}</div>'
     f"<h2>Weitere Meldungen</h2>{unten}</section>"
     f'<section data-panel="main" id="p-aktien" hidden><div class="sub">{sub_btns}</div>{aktien_html}</section>'
     f'<section data-panel="main" id="p-fun" hidden><h2>Fun Facts</h2>{fun_html}</section>'
     f'<section data-panel="main" id="p-todo" hidden>{todo_html}</section>'
+    f'<section data-panel="main" id="p-board" hidden></section>'
     '<p class="foot">Zusammenfassungen, Erklärungen, Einschätzungen und Fun Facts sind von einer KI geschrieben und '
     f"können Fehler enthalten. Keine Anlageberatung. Stand: {stand}</p></div>"
     "<script>" + JS + "</script>"
+    + '<script src="board.js" charset="utf-8"></script>'
 )
 open("index.html", "w", encoding="utf-8").write(page)
 
