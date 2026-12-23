@@ -1,6 +1,10 @@
 {
- "datum": "22.12.2026",
- "facts_heute": [],
+ "datum": "23.12.2026",
+ "facts_heute": [
+  "Krähen und Raben sind in der Lage, sich einzelne menschliche Gesichter über viele Jahre hinweg einzuprägen und diese Information sogar an ihren Nachwuchs weiterzugeben.",
+  "Auf der Erde gibt es geschätzt über drei Billionen Bäume – das sind deutlich mehr Bäume, als es Sterne in unserer Milchstraße gibt.",
+  "Die älteste bekannte erhaltene Glühbirne der Welt brennt seit 1901 in einer Feuerwache im kalifornischen Livermore und ist fast ununterbrochen in Betrieb."
+ ],
  "alle": [
   "Der Ozean bedeckt zwar mehr als 70 Prozent der Erdoberfläche, ist jedoch bis heute zu weniger als 25 Prozent detailliert kartiert worden.",
   "Honig verdirbt durch seinen sehr geringen Wassergehalt und hohen Zuckergehalt praktisch nie; Archäologen fanden in altägyptischen Gräbern noch essbaren Honig.",
@@ -97,7 +101,10 @@
   "Das Neunbinden-Gürteltier bringt fast ausnahmslos genetisch identische Vierlinge zur Welt, da sich eine einzelne befruchtete Eizelle stets in vier eigenständige Embryonen teilt.",
   "Das Okapi im afrikanischen Regenwald besitzt eine so lange, bläuliche Zunge, dass es sich damit problemlos die eigenen Augen und Ohren ausputzen kann.",
   "Auf der indonesischen Insel Bali wird an Nyepi, dem Tag der Stille, das gesamte öffentliche Leben einschließlich des internationalen Flughafens für 24 Stunden vollständig stillgelegt.",
-  "Venusfliegenfallen können bis zu fünf mechanische Reize ihrer Sinneshaare mitzählen, um Energie zu sparen und die Falle erst bei echter, zappelnder Beute fest zu verschließen."
+  "Venusfliegenfallen können bis zu fünf mechanische Reize ihrer Sinneshaare mitzählen, um Energie zu sparen und die Falle erst bei echter, zappelnder Beute fest zu verschließen.",
+  "Krähen und Raben sind in der Lage, sich einzelne menschliche Gesichter über viele Jahre hinweg einzuprägen und diese Information sogar an ihren Nachwuchs weiterzugeben.",
+  "Auf der Erde gibt es geschätzt über drei Billionen Bäume – das sind deutlich mehr Bäume, als es Sterne in unserer Milchstraße gibt.",
+  "Die älteste bekannte erhaltene Glühbirne der Welt brennt seit 1901 in einer Feuerwache im kalifornischen Livermore und ist fast ununterbrochen in Betrieb."
  ],
  "daten": {
   "Der Mount Everest wächst durch die Erdwärme und die Kollision der indischen und eurasischen Kontinentalplatte jedes Jahr um etwa vier Millimeter in die Höhe.": "17.11.2026",
@@ -183,6 +190,9 @@
   "Das Neunbinden-Gürteltier bringt fast ausnahmslos genetisch identische Vierlinge zur Welt, da sich eine einzelne befruchtete Eizelle stets in vier eigenständige Embryonen teilt.": "19.12.2026",
   "Das Okapi im afrikanischen Regenwald besitzt eine so lange, bläuliche Zunge, dass es sich damit problemlos die eigenen Augen und Ohren ausputzen kann.": "20.12.2026",
   "Auf der indonesischen Insel Bali wird an Nyepi, dem Tag der Stille, das gesamte öffentliche Leben einschließlich des internationalen Flughafens für 24 Stunden vollständig stillgelegt.": "20.12.2026",
-  "Venusfliegenfallen können bis zu fünf mechanische Reize ihrer Sinneshaare mitzählen, um Energie zu sparen und die Falle erst bei echter, zappelnder Beute fest zu verschließen.": "20.12.2026"
+  "Venusfliegenfallen können bis zu fünf mechanische Reize ihrer Sinneshaare mitzählen, um Energie zu sparen und die Falle erst bei echter, zappelnder Beute fest zu verschließen.": "20.12.2026",
+  "Krähen und Raben sind in der Lage, sich einzelne menschliche Gesichter über viele Jahre hinweg einzuprägen und diese Information sogar an ihren Nachwuchs weiterzugeben.": "23.12.2026",
+  "Auf der Erde gibt es geschätzt über drei Billionen Bäume – das sind deutlich mehr Bäume, als es Sterne in unserer Milchstraße gibt.": "23.12.2026",
+  "Die älteste bekannte erhaltene Glühbirne der Welt brennt seit 1901 in einer Feuerwache im kalifornischen Livermore und ist fast ununterbrochen in Betrieb.": "23.12.2026"
  }
 }
